@@ -1,0 +1,32 @@
+name: ums_app
+description: "University Management System (UMS) - Flutter mobile app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.11.1
+  provider: ^6.1.5+1
+  fl_chart: ^1.3.2
+  mobile_scanner: ^7.5.0
+  qr_flutter: ^4.1.0
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
